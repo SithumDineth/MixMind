@@ -1,0 +1,55 @@
+{
+  "dataset_id": "combined",
+  "dataset_name": "combined_cleaned_sentiment_dataset.csv",
+  "total_dataset_rows": 21342,
+  "split_description": "Stratified 80/20 split · 100 held-out test rows",
+  "evaluated_sample_size": 100,
+  "classes_count": 3,
+  "evaluated_at": "2026-12-06T17:38:46.088292+00:00",
+  "models": [
+    {
+      "id": "xlmr_sinhala",
+      "name": "XLM-R Sinhala",
+      "short_name": "XLM-R Sinhala",
+      "accuracy": 78.0,
+      "precision": 79.8,
+      "recall": 78.0,
+      "f1": 78.1,
+      "color": "#8ec5ff",
+      "rationale": "Fine-tuned Sinhala XLM-RoBERTa model (xlmr_sinhala_model) tailored for Sinhala script and Sinhala–English code-mixed sentiment."
+    },
+    {
+      "id": "xlmr_large",
+      "name": "XLM-R Large",
+      "short_name": "XLM-R Large",
+      "accuracy": 76.0,
+      "precision": 76.0,
+      "recall": 76.0,
+      "f1": 75.7,
+      "color": "#a87c56",
+      "rationale": "24-layer XLM-RoBERTa Large transformer (xlmr_large_model) trained on 3-class Sinhala–English sentiment classification."
+    },
+    {
+      "id": "svm",
+      "name": "TF-IDF + SVM",
+      "short_name": "SVM",
+      "accuracy": 71.0,
+      "precision": 75.3,
+      "recall": 71.0,
+      "f1": 68.0,
+      "color": "#70533f",
+      "rationale": "Tuned LinearSVC classifier (best_linear_svm.pkl) using TF-IDF n-grams over preprocessed Romanized Sinhala and English tokens."
+    },
+    {
+      "id": "nb",
+      "name": "Weighted Naive Bayes",
+      "short_name": "Weighted NB",
+      "accuracy": 55.0,
+      "precision": 59.0,
+      "recall": 55.0,
+      "f1": 55.0,
+      "color": "#3b2418",
+      "rationale": "Class-weighted Multinomial Naive Bayes baseline (weighted_nb.pkl) providing fast probabilistic scoring."
+    }
+  ]
+}

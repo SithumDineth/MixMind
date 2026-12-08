@@ -1,0 +1,41 @@
+# Python & Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Node & Frontend build artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Environment & IDE files
+.env
+.env.*
+.vscode/
+.idea/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime backend caches (keep precomputed 3-class evaluation caches)
+backend/.cache/latest_csv_analysis.json
+backend/.cache/*.tmp
+
+# Large transformer weights & unused model artifacts (exceed GitHub 100 MB limit)
+models/**/*.safetensors
+models/**/*.bin
+models/**/tokenizer.json
+models/xlmr_base_model/
+
+# Non-dataset documents placed under datasets/
+datasets/**/*.docx

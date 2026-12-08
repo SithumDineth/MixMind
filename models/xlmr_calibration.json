@@ -1,0 +1,16 @@
+{
+  "labels_order": [
+    "Negative",
+    "Neutral",
+    "Positive",
+    "Conflict"
+  ],
+  "logit_bias": {
+    "Negative": 0.5668,
+    "Neutral": 0.0926,
+    "Positive": 0.3434,
+    "Conflict": 2.0018
+  },
+  "validation_size": 400,
+  "objective": "0.65 * macro_f1 + 0.35 * accuracy"
+}

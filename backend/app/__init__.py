@@ -1,0 +1,1 @@
+"""MixMind backend package."""
